@@ -1,0 +1,2 @@
+# Template
+Mod create fnf
